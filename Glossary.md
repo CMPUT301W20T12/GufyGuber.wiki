@@ -1,0 +1,1 @@
+Put definitions of any special terminology in the application domain (i.e., not programming terms) here.
