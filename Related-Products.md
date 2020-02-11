@@ -19,6 +19,11 @@ Another popular ride-sharing service that facilitates rider and driver transacti
 * Vehicle + driver + license plate information
 * Estimates fares for rider
 
+## Guuber
+**https://github.com/CMPUT301W20T11/Guuber**
+
+* Currently in development. Feature set unknown.
+
 # Related Products
 ## Turo
 **https://turo.com/**
