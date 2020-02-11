@@ -22,7 +22,9 @@ Another popular ride-sharing service that facilitates rider and driver transacti
 ## Guuber
 **https://github.com/CMPUT301W20T11/Guuber**
 
-* Currently in development. Feature set unknown.
+* Currently in development.
+* Full feature set unknown.
+* Will be one of the first to market to support QR-Bucks.
 
 # Related Products
 ## Turo
