@@ -41,43 +41,56 @@
 ### User profile
 ***
 **US 03.01.01**: As a user, I want a profile with a unique username and my contact information.
+* Users (riders and drivers) would like to be uniquely identifiable and contactable.
 ***
 **US 03.02.01**: As a user, I want to edit the contact information in my profile.
+* Users want to be able to update their personal information, as it may change over time.
 ***
 **US 03.03.01**: As a user, I want to, when a username is presented for a thing, retrieve and show its contact information.
+* Users would like to be able to gather information about other users with which they are involved (as this should be the only time another username is presented).
 ***
 
 ### Searching
 ***
 **US 04.01.01**: As a driver, I want to browse and search for open requests by geo-location.
+* Drivers would like to find ride requests as close to them as possible for the sake of time efficiency.
 ***
 
 ### Accepting
 ***
 **US 05.01.01**: As a driver,  I want to accept a request I agree with and accept that offered payment upon completion.
+* Drivers would like to have choice about the rides requests that they take on as opposed to being dispatched to jobs without their input.
 ***
 **US 05.02.01**: As a driver, I want to view the current active request.
+* Drivers would like to review the details of a rider's request to confirm those details and pickup / drop-off the rider in the correct locations.
 ***
 **US 05.03.01**: As a driver, I want to be notified if my ride offer was accepted.
+* UNCLEAR
 ***
 
 ### Offline Behavior
 ***
 **US 06.01.01**: As an driver, I want to see requests that I already accepted while offline.
+* Drivers would like the app to be robust in the event of intermittent internet connections so that they can still perform their service for the current rider, even if they lose connection.
 ***
 **US 06.02.01**: As a rider, I want to see the current request, even if I am offline.
+* Riders would like to confirm the details of their request, even if they lose internet connection for peace of mind.
 ***
 
 ### Location
 ***
 **US 07.01.01**: As a rider, I want to specify a start and end geo locations on a map for a request.
+* Riders would like to use a helpful map-based GUI instead of memorizing their current gps-coordinates / address as well as the gps-coordinates / address of their destination.
 ***
 **US 07.02.01**: As a driver, I want to view start and end geo locations on a map for a request.
+* Drivers would like to get an idea of how long the request will take, and how difficult it is before they decide to accept the request.
 ***
 
 ### Payment
 ***
 **US 08.01.01**: As a rider I wish to generate a QR-Bucks QR Code for my driver to scan to pay them.
+* Riders are interested in using an alternative currency that does not require anything beyond their phone to facilitate transactions.
 ***
 **US 08.02.01**: As a driver I want to scan my rider's QR-Bucks to get paid!
+* Drivers are interested in accepting an alternative currency that is guaranteed to work since riders will have needed a phone to make the ride request in the first place.
 ***
