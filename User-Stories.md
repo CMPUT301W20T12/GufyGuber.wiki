@@ -1,30 +1,41 @@
 ### Requests
 ***
 **US 01.01.01**: As a rider, I want to request rides between two locations.
-* Riders would like to specify 
+* Riders would like to specify start and end points in order to be picked up at the correct location, and dropped off at the correct location.
+* Riders do not want to flag down drivers manually.
 ***
 **US 01.02.01**: As a rider, I want to see current request I have open.
+* Riders would like to review the details of their request to confirm those details.
 ***
 **US 01.03.01**: As a rider, I want to be notified if my request is accepted.
+* Riders would like to know if a driver is on the way, or if they are waiting without hope.
 ***
 **US 01.04.01**: As a rider, I want to cancel requests.
+* Riders would like to be able to change their mind about a request, or possibly fix a request with mistakes.
 ***
 **US 01.05.01**: As a rider, I want to be able to phone or email the driver who accepted a request.
+* Riders would like open and honest communication with the driver as necessary.
 ***
 **US 01.06.01**: As a rider, I want an estimate of a fair fare to offer to drivers and I should be able to offer more.
+* Riders may not know what a fair price for the service is, and would like to make an informed offer.
 ***
 **US 01.07.01**: As a rider, I want to confirm the completion of a request and enable payment.
+* Riders want the power to confirm that service has been rendered appropriately before paying.
 ***
 **US 01.08.01**: As a rider, I want to cancel a ride before the rider picks me up.
+* See US 01.04.01
 ***
 **US 1.10.01**: As a rider, I want to see the driver's profile and ratings.
+* Riders would like to vet their driver in order to feel safe.
 ***
 **US 1.11.01**: As a rider, I want to rate a driver for his/her service thumbs up or thumbs down.
+* Riders would like to help other riders make informed decisions and also punish / reward drivers in a non-monetary way as appropriate.
 ***
 
 ### Ride Status
 ***
 **US 02.01.01**: As a rider or driver, I want to see the status of a request that I am involved in
+* Drivers and riders would like to remain informed with regard to requests.
 ***
 
 ### User profile
