@@ -11,7 +11,8 @@
 * Riders would like to know if a driver is on the way, or if they are waiting without hope.
 ***
 **US 01.04.01**: As a rider, I want to cancel requests.
-* Riders would like to be able to change their mind about a request, or possibly fix a request with mistakes.
+* Riders would like to be able to change their mind about a request.
+* Riders may want to fix a request with mistakes.
 ***
 **US 01.05.01**: As a rider, I want to be able to phone or email the driver who accepted a request.
 * Riders would like open and honest communication with the driver as necessary.
@@ -29,7 +30,8 @@
 * Riders would like to vet their driver in order to feel safe.
 ***
 **US 1.11.01**: As a rider, I want to rate a driver for his/her service thumbs up or thumbs down.
-* Riders would like to help other riders make informed decisions and also punish / reward drivers in a non-monetary way as appropriate.
+* Riders would like to help other riders make informed decisions.
+* Riders would like to punish / reward drivers in a non-monetary way as appropriate.
 ***
 
 ### Ride Status
