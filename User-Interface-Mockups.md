@@ -1,5 +1,5 @@
 ### Project 2 UI Mockups (View Access Only)
-To view an interactive walk through of the user experience, click [here](https://invis.io/U4VXLRLJ5YH).
+To view an interactive walk through of the user experience for this iteration, click [here](https://invis.io/U4VXLRLJ5YH).
 
 ### Project 3 UI Mockups
 
