@@ -14,7 +14,7 @@ As a rider, I want to be notified if my request is accepted.
 * Riders would like to know if a driver is on the way, or if they are waiting without hope.
 
 ### US 01.04.01
-As a rider, I want to cancel [requests](#us-01.01.01).
+As a rider, I want to cancel requests.
 * Riders would like to be able to change their mind about a request.
 * Riders may want to fix a request with mistakes.
 
