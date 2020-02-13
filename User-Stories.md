@@ -85,7 +85,7 @@ As a driver, I want to view the current active request.
 
 ### US 05.03.01
 As a driver, I want to be notified if my ride offer was accepted.
-* UNCLEAR
+* When there is a ride request that both a rider and driver have agreed to, the driver involved would like to receive a notification.
 
 
 ## Offline Behavior
