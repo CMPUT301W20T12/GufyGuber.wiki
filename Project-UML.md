@@ -1,1 +1,1 @@
-<div style="width: 960px; height: 720px; margin: 10px; position: relative;"><iframe allowfullscreen frameborder="0" style="width:960px; height:720px" src="https://www.lucidchart.com/documents/embeddedchart/8a1788e2-bce6-4fd7-86d9-3e314594ddbf" id="2.jxhV-qMckK"></iframe></div>
+The latest up-to-date UML can be found [here](https://www.lucidchart.com/publicSegments/view/425febf4-57ee-4710-8b40-d3d9d49443f1).
