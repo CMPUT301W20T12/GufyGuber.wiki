@@ -95,7 +95,7 @@ As an driver, I want to see requests that I already accepted while offline.
 * Drivers would like the app to be robust in the event of intermittent internet connections so that they can still perform their service for the current rider, even if they lose connection.
 
 ### US 06.02.01
-s a rider, I want to see the current request, even if I am offline.
+As a rider, I want to see the current request, even if I am offline.
 * Riders would like to confirm the details of their request, even if they lose internet connection for peace of mind.
 
 
