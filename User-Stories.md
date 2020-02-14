@@ -34,11 +34,11 @@ As a rider, I want to confirm the completion of a request and enable payment.
 As a rider, I want to cancel a ride before the rider picks me up.
 * See US 01.04.01
 
-### US 1.10.01
+### US 01.10.01
 As a rider, I want to see the driver's profile and ratings.
 * Riders would like to vet their driver in order to feel safe.
 
-### US 1.11.01
+### US 01.11.01
 As a rider, I want to rate a driver for his/her service thumbs up or thumbs down.
 * Riders would like to help other riders make informed decisions.
 * Riders would like to punish / reward drivers in a non-monetary way as appropriate.
