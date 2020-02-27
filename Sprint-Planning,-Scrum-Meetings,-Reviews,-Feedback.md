@@ -1,5 +1,5 @@
 ## Meeting Schedule
-Two meetings per week; Tuesdays at 5:00 (in lab, meeting with Alexander) and Thursdays at 3:30 (CSC 2-62)
+Two meetings per week; Tuesdays at 5:00 (in lab, meeting with Alexander) and Thursdays at 4:00 (CSC 2-62)
 
 ### Tuesday, February 25, 2020
 **Purpose:** Progress check in from Project 2 and feedback on Project 2
@@ -25,9 +25,29 @@ Two meetings per week; Tuesdays at 5:00 (in lab, meeting with Alexander) and Thu
 ### Thursday, Febuary 27, 2020
 **Purpose:** Planning 
 
-**Length:** 
+**Length:** 40 minutes
 
+**Points of Note**
+* Clarification from Customer: Don't have a log in screen every time the app is opened. Remember the email on the device and log them in when the app opens 
+* Trying to keep minAPI level low (currently at 16)
 
+**Progress**
+* Modeling finished for ride requests and time stuff
+* Started modeling for User, Rider, Driver, and Vehicle classes 
+* QR camera scanner working
+* Geo-location working 
 
+**Problems**
+* Spent a lot of time trying to figure out unique username and log in credentials. Clarified this with customer (see note); will have to back track a bit to 
+* Generating QR codes
 
+**Plan**
+* UI for starting new request 
+* Finish registration and login
+* Integrate gmail authentication
+* Generate QR code
 
+### Tuesday, March 03, 2020
+**Purpose:**
+
+**Length:**
