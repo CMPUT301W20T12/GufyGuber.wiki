@@ -1,6 +1,6 @@
 ## Meeting Schedule
 Two meetings per week; Tuesdays at 5:00 (in lab, meeting with Alexander) and Thursdays at 4:00 (CSC 2-62)
-
+****
 ### Tuesday, February 25, 2020
 **Purpose:** Progress check in from Project 2 and feedback on Project 2
 
@@ -21,6 +21,8 @@ Two meetings per week; Tuesdays at 5:00 (in lab, meeting with Alexander) and Thu
         - [ ] Can a driver have more than one vehicle?
         - [ ] Check multiplicities
         - [ ] State explicitly that getters/setters not shown 
+
+****
 
 ### Thursday, Febuary 27, 2020
 **Purpose:** Planning 
@@ -46,6 +48,8 @@ Two meetings per week; Tuesdays at 5:00 (in lab, meeting with Alexander) and Thu
 * Finish registration and login
 * Integrate gmail authentication
 * Generate QR code
+
+****
 
 ### Tuesday, March 03, 2020
 **Purpose:**
