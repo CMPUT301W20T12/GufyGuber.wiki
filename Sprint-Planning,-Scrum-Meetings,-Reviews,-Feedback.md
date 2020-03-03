@@ -18,9 +18,9 @@ Two meetings per week; Tuesdays at 5:00 (in lab, meeting with Alexander) and Thu
         - [ ] US 06 - have some kind of indicator/notification that the application is running in offline mode
         - [ ] How do I actually edit the profile?
     * OO/UML:
-        - [ ] Can a driver have more than one vehicle?
-        - [ ] Check multiplicities
-        - [ ] State explicitly that getters/setters not shown 
+        - [x] Can a driver have more than one vehicle?
+        - [x] Check multiplicities
+        - [x] State explicitly that getters/setters not shown 
 
 ****
 
