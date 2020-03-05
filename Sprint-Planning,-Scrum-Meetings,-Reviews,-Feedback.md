@@ -52,6 +52,13 @@ Two meetings per week; Tuesdays at 5:00 (in lab, meeting with Alexander) and Thu
 ****
 
 ### Tuesday, March 03, 2020
-**Purpose:**
+**Purpose:** Progress check in
+
+**Length:** 10 minutes
+
+****
+
+### Tuesday, March 05, 2020
+**Purpose:** 
 
 **Length:**
