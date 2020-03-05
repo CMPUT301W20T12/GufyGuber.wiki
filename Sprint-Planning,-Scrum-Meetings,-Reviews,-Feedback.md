@@ -59,6 +59,13 @@ Two meetings per week; Tuesdays at 5:00 (in lab, meeting with Alexander) and Thu
 ****
 
 ### Tuesday, March 05, 2020
-**Purpose:** 
+**Purpose:** Bi-Weekly Scrum and Collaborative Work
 
-**Length:**
+**Length:** 1 hour
+
+* Reviewed progress
+* Updated project board
+* Began integration of individual modules
+* 
+
+
