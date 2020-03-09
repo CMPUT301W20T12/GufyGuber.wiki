@@ -2,7 +2,7 @@
 To view an interactive walk through of the user experience for this iteration, click [here](https://invis.io/U4VXLRLJ5YH).
 
 ### Project 3 UI Mockups
-An updated version of the user experience for this checkpoint can be viewed [here](https://invis.io/U4VXLRLJ5YH#/408533532_Register_Driver)
+An updated version of the user experience for this checkpoint can be viewed [here](https://invis.io/U4VXLRLJ5YH).
 
 ### Project 4 UI Mockups
 
