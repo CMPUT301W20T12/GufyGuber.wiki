@@ -13,7 +13,7 @@ Two meetings per week; Tuesdays at 5:00 (in lab, meeting with Alexander) and Thu
 
 * Feedback from Alexander on Project 2 to address for Project 3:
     * US/UI:
-        - [ ] Format the rationale for US using agile practice of "So that..." statements
+        - [x] Format the rationale for US using agile practice of "So that..." statements
         - [ ] US 05.03.01 - as a driver notification of accepted ride offer not completely clear
         - [x] US 06 - have some kind of indicator/notification that the application is running in offline mode _(added project issue on this, but may not be implemented for phase 3 deadline)_
         - [x] How do I actually edit the profile?
