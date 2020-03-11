@@ -15,8 +15,8 @@ Two meetings per week; Tuesdays at 5:00 (in lab, meeting with Alexander) and Thu
     * US/UI:
         - [ ] Format the rationale for US using agile practice of "So that..." statements
         - [ ] US 05.03.01 - as a driver notification of accepted ride offer not completely clear
-        - [ ] US 06 - have some kind of indicator/notification that the application is running in offline mode
-        - [ ] How do I actually edit the profile?
+        - [x] US 06 - have some kind of indicator/notification that the application is running in offline mode _(added project issue on this, but may not be implemented for phase 3 deadline)_
+        - [x] How do I actually edit the profile?
     * OO/UML:
         - [x] Can a driver have more than one vehicle?
         - [x] Check multiplicities
