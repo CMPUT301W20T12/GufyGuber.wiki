@@ -52,13 +52,13 @@ Two meetings per week; Tuesdays at 5:00 (in lab, meeting with Alexander) and Thu
 ****
 
 ### Tuesday, March 03, 2020
-**Purpose:** Progress check in
+**Purpose:** Weekly Stand Up
 
 **Length:** 10 minutes
 
 ****
 
-### Tuesday, March 05, 2020
+### Thursday, March 05, 2020
 **Purpose:** Bi-Weekly Scrum and Collaborative Work
 
 **Length:** 1 hour
@@ -66,6 +66,19 @@ Two meetings per week; Tuesdays at 5:00 (in lab, meeting with Alexander) and Thu
 * Reviewed progress
 * Updated project board
 * Began integration of individual modules
-* 
 
+****
+
+### Tuesday, March 03, 2020
+**Purpose:** Weekly Stand Up & Brief Demo
+
+**Length:** 15 minutes
+
+**Problems**
+* Having issues writing tests with all the firebase dependencies - Alexander suggested mock objects for testing purposes
+* Need to get Alexanders key for google sign in purposes
+* Finish addressing the rest of feedback under February 25 meeting
+* Will likely need to update UI to be cleaner/less basic for final phase of project, but what we have for now is sufficient 
+
+****
 
