@@ -69,7 +69,7 @@ Two meetings per week; Tuesdays at 5:00 (in lab, meeting with Alexander) and Thu
 
 ****
 
-### Tuesday, March 03, 2020
+### Tuesday, March 10, 2020
 **Purpose:** Weekly Stand Up & Brief Demo
 
 **Length:** 15 minutes
@@ -81,4 +81,11 @@ Two meetings per week; Tuesdays at 5:00 (in lab, meeting with Alexander) and Thu
 * Will likely need to update UI to be cleaner/less basic for final phase of project, but what we have for now is sufficient 
 
 ****
+
+### Thursday, March 12, 2020
+**Purpose:** Weekly Stand Up & Final Meeting before Project 3 Deadline
+
+**Length:**
+
+
 
