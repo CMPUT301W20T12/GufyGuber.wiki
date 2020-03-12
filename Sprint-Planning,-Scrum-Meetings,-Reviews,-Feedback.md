@@ -85,7 +85,13 @@ Two meetings per week; Tuesdays at 5:00 (in lab, meeting with Alexander) and Thu
 ### Thursday, March 12, 2020
 **Purpose:** Weekly Stand Up & Final Meeting before Project 3 Deadline
 
-**Length:**
+**Length:** 30 minutes
+
+**Things to complete for Friday**
+* Finish code documentation
+* Add Alexander to
+* Update drawer
+* Update edit driver profile
 
 
 
