@@ -5,8 +5,8 @@
 
 ### Project 3 Storyboard Sequence
 * Up-to-date native link [here](https://www.lucidchart.com/documents/view/c5894440-65d4-4576-aa18-0e15c2b14939/0_0).
-* Up-to-date high-quality PDF [here](https://www.lucidchart.com/publicSegments/view/fafdaa2e-381c-4f0d-b0df-0e315d3ba728).
-![Gufy Guber UI Flow](https://www.lucidchart.com/publicSegments/view/f71ff9d9-f588-4d0a-b838-4c813b8e9466/image.png)
+* Up-to-date high-quality PDF [here](https://www.lucidchart.com/publicSegments/view/d628f7bb-0193-42e1-937f-24525d62520c).
+![Gufy Guber UI Flow](https://www.lucidchart.com/publicSegments/view/9036d98d-e367-4058-814f-fb65f38cfa02/image.png)
 
 
 ### Project 4 Storyboard Sequence
