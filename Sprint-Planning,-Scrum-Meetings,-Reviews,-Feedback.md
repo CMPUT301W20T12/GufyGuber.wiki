@@ -93,5 +93,25 @@ Two meetings per week; Tuesdays at 5:00 (in lab, meeting with Alexander) and Thu
 * Update drawer
 * Update edit driver profile
 
+****
+
+### Tuesday, March 17, 2020
+**Purpose:** Weekly Stand Up with Alex
+
+**Length:**
+
+**Points discussed**
+* Fine with having separate accounts for driver/rider but can update if we want
+* Finish up the last of the issues/bugs on the Project board
+* start upgrading UI/UX
+* Look into driver rating system
+* GPS Locations permissions set up
+* Search bar on rider map fragment - still work in progress
+* working on route API
+* updating current request view so we don't show one when there isn't a ride pending 
+
+**Notes from Alex**
+* don't need the google maps street route, we can just use a straight line between the markers (bonus marks for quality, but won't loose any marks)
+* Will get confirmation later in the week, but Project 4 Demo should be on March 31, and will need to be delivered online
 
 
