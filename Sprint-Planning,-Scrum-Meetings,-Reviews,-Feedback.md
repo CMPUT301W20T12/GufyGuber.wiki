@@ -98,7 +98,7 @@ Two meetings per week; Tuesdays at 5:00 (in lab, meeting with Alexander) and Thu
 ### Tuesday, March 17, 2020
 **Purpose:** Weekly Stand Up with Alex
 
-**Length:**
+**Length:** 15 minutes
 
 **Points discussed**
 * Fine with having separate accounts for driver/rider but can update if we want
