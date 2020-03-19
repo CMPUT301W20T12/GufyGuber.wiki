@@ -114,4 +114,13 @@ Two meetings per week; Tuesdays at 5:00 (in lab, meeting with Alexander) and Thu
 * don't need the google maps street route, we can just use a straight line between the markers (bonus marks for quality, but won't loose any marks)
 * Will get confirmation later in the week, but Project 4 Demo should be on March 31, and will need to be delivered online
 
+****
 
+### Thursday, March 19, 2020
+**Purpose:** Weekly Stand Up 
+
+**Length:** 1 hour
+
+* Can we got profile pictures?
+* Need some sort of record of payment 
+* 
