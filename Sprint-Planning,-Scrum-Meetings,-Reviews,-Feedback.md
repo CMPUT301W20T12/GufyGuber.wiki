@@ -121,6 +121,19 @@ Two meetings per week; Tuesdays at 5:00 (in lab, meeting with Alexander) and Thu
 
 **Length:** 1 hour
 
-* Can we got profile pictures?
+* Can we get profile pictures?
 * Need some sort of record of payment 
-* 
+
+****
+
+### Tuesday, March 24, 2020
+**Purpose:** Weekly Stand Up 
+
+**Length:** 15 minutes
+
+* Should have P3 marks & feedback tomorrow
+* For P4, we should try to add some sort of intent testing (problems with google sign in, but try to get something for this)
+* Final presentation is on the 31st via Meet/Zoom. Have a recorded video ready in case there are technical issues
+* ~ 7 minute presentation, ~ 3 minute Q&A
+* Not a technical demo (don't get into code), more a marketing gig - highlight US/UX & Features
+* can send Alex video early for feedback
