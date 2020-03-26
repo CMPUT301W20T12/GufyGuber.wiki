@@ -137,3 +137,10 @@ Two meetings per week; Tuesdays at 5:00 (in lab, meeting with Alexander) and Thu
 * ~ 7 minute presentation, ~ 3 minute Q&A
 * Not a technical demo (don't get into code), more a marketing gig - highlight US/UX & Features
 * can send Alex video early for feedback
+
+* Feedback from Alexander on Project 3:
+    * [x] Have a clear message when there is no current ride
+    * [x] Enforce proper formats for phone / email.
+    * [ ] Enforce a minimum for rider fare offer
+    * [ ] Organize code into more directories
+    * [ ] More comprehensive testing and at least one intent testing
