@@ -141,6 +141,18 @@ Two meetings per week; Tuesdays at 5:00 (in lab, meeting with Alexander) and Thu
 * Feedback from Alexander on Project 3:
     * [x] Have a clear message when there is no current ride
     * [x] Enforce proper formats for phone / email.
-    * [ ] Enforce a minimum for rider fare offer
+    * [x] Enforce a minimum for rider fare offer - have a "free ride" as a feature
     * [ ] Organize code into more directories
     * [ ] More comprehensive testing and at least one intent testing
+
+****
+
+### Tuesday, March 26, 2020
+**Purpose:** Weekly Stand Up 
+
+**Length:** 15 minutes
+
+* Addressed some of Alex's feedback (unit testing, enforcing formats)
+* Will start on Wallet object to keep track of transactions
+* Working on Bugs
+* Need to plan presentation
