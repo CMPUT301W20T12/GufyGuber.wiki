@@ -11,4 +11,6 @@
 
 
 ### Project 4 Storyboard Sequence
-![Gufy Guber UI Flow Part 4](https://www.lucidchart.com/publicSegments/view/a46fb21f-a7ea-487e-8fc8-a2f223fd348b/image.png)
+* Up-to-date native link [here](https://www.lucidchart.com/documents/view/19c0af1d-000f-4610-89e9-115ac5639f29/0_0).
+* Up-to-date high-quality PDF [here](https://www.lucidchart.com/documents/view/19c0af1d-000f-4610-89e9-115ac5639f29/0_0).
+![Gufy Guber UI Flow Part 4](https://www.lucidchart.com/publicSegments/view/7b418148-3ccb-42b4-943a-c310ba905b2b/image.png)
