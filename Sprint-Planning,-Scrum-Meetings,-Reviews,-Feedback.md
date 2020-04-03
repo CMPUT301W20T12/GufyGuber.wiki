@@ -142,8 +142,8 @@ Two meetings per week; Tuesdays at 5:00 (in lab, meeting with Alexander) and Thu
     * [x] Have a clear message when there is no current ride
     * [x] Enforce proper formats for phone / email.
     * [x] Enforce a minimum for rider fare offer - have a "free ride" as a feature
-    * [ ] Organize code into more directories
-    * [ ] More comprehensive testing and at least one intent testing
+    * [x] Organize code into more directories
+    * [x] More comprehensive testing and at least one intent testing
 
 ****
 
